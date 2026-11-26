@@ -113,3 +113,12 @@ public/               CSS, JavaScript (main.js behaviour, motion.js animation), 
 src/client/           Entry file for the Motion bundle
 test/                 API, booking and admin tests (node --test)
 ```
+
+## Neon Highway (racing game)
+
+`race/index.html` is a self-contained arcade racing game: one HTML file with no dependencies. Open it in a browser, or visit `/race/` on the GitHub Pages site.
+
+- **Goal:** reach each checkpoint before the timer runs out. Every checkpoint adds time, but a little less each time.
+- **Keyboard:** arrows or WASD to drive, Space or Shift for nitro, P or Esc to pause, M to mute.
+- **Touch:** the car accelerates on its own. On-screen buttons steer, brake and fire nitro.
+- **Scoring:** distance, overtakes (+100), nitro orbs (+50) and checkpoints (+500). The best score is saved in the browser.
